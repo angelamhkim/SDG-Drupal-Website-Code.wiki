@@ -2,3 +2,4 @@
 - Getting Started
 - How it works
 - How To Contribute
+- FAQ : General
