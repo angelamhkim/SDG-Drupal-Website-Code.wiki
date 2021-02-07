@@ -1,0 +1,1 @@
+Explain structure of the website
