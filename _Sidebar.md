@@ -1,5 +1,5 @@
 - Home
 - Getting Started
 - How it works
-- How To Contribute
+- How to Contribute
 - FAQ : General
