@@ -1,7 +1,9 @@
 Welcome to the SDG-Drupal-Website-Code wiki!
 This repository aims to centralize all code on the [sdg.lamayor.org](https://sdg.lamayor.org/) website.
 
-This repository is organized into folders which roughly reflect the hierarchy on the website.
+There are two main categories: webpages and components.
+Components are snippets of code that are deployed in 1+ pages.
+Within webpages lies a hierarchy similar to the sitemap.
 Example: SDG pages / Goal 1
 
 par-before refers to Paragraphs Before box in Drupal.
