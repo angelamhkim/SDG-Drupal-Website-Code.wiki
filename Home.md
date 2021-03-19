@@ -6,7 +6,8 @@ Components are snippets of code that are deployed in 1+ pages.
 Within webpages lies a hierarchy similar to the sitemap.
 Example: SDG pages / Goal 1
 
-par-before refers to Paragraphs Before box in Drupal.
+par-before refers to the Paragraphs Before box in Drupal.
+par-after refers to the Paragraphs After box in Drupal.
 
 ### Links
 -----
