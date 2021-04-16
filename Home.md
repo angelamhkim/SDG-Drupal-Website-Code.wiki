@@ -13,3 +13,8 @@ par-after refers to the Paragraphs After box in Drupal.
 -----
 - Internal links open in the same window.
 - External links open in a new tab.
+
+### Articles
+
+SDGs Addressed
+Dimensions: width 100px; height 175px
